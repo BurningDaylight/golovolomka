@@ -3,8 +3,6 @@
 
 #include "figure.h"
 
-// TODO: Use projections on each edge of field!
-
 
 struct figure_placement_heuristics_t
 {
